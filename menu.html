@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Menu - Foodie Restaurant</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial;
+background:#111;
+color:white;
+text-align:center;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+background:black;
+z-index:1000;
+box-shadow:0 3px 10px rgba(0,0,0,0.6);
+}
+
+.logo{
+color:#ffb300;
+font-size:22px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ffb300;
+}
+
+/* HEADING */
+
+h1{
+margin-top:100px;
+margin-bottom:40px;
+color:#ffb300;
+font-size:32px;
+}
+
+/* MENU GRID */
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+/* CARD */
+
+.item{
+background:#1a1a1a;
+border-radius:12px;
+overflow:hidden;
+transition:0.3s;
+border:1px solid #222;
+}
+
+.item:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(255,179,0,0.3);
+}
+
+/* IMAGE */
+
+.item img{
+width:100%;
+height:180px;
+object-fit:cover;
+display:block;
+border-bottom:2px solid #ffb300;
+}
+
+/* TEXT */
+
+.item h3{
+margin:10px;
+color:#ffb300;
+}
+
+.price{
+margin-bottom:15px;
+font-weight:bold;
+color:#ffd633;
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+.menu{
+grid-template-columns:1fr;
+}
+}
+/* HERO SECTION */
+
+.hero{
+margin-top:80px;
+padding:60px 20px;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.8)),
+url("https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg");
+background-size:cover;
+background-position:center;
+}
+
+.hero h2{
+color:#ff0000;
+font-size:38px;
+margin-bottom:10px;
+font-weight:bold;
+letter-spacing:1px;
+text-shadow:0 0 2px rgba(0,0,0,0.6);
+}
+    
+.hero p{
+font-size:18px;
+max-width:600px;
+margin:auto;
+color:#f5f5f5;
+line-height:1.6;
+}
+
+/* FOOTER */
+
+footer{
+margin-top:60px;
+padding:30px 20px;
+background:#000;
+border-top:2px solid #ffb300;
+}
+
+footer p{
+color:#aaa;
+font-size:14px;
+}
+
+footer span{
+color:#ffb300;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Foodie</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="gallery.html">Gallery</a><br>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+<div class="hero">
+
+<h2>Delicious Food Menu</h2>
+
+<p>
+Enjoy our carefully prepared dishes made with fresh ingredients and authentic flavors.
+</p>
+
+</div>
+<h1>Our Menu</h1>
+
+<div class="menu">
+
+<div class="item">
+<img src="https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg" loading="lazy">
+<h3>Italian Pizza</h3>
+<p class="price">₹299</p>
+</div>
+
+<div class="item">
+<img src="https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg" loading="lazy">
+<h3>Chicken Biryani</h3>
+<p class="price">₹250</p>
+</div>
+
+<div class="item">
+<img src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg" loading="lazy">
+<h3>Cheese Burger</h3>
+<p class="price">₹180</p>
+</div>
+
+<div class="item">
+<img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg" loading="lazy">
+<h3>Pasta</h3>
+<p class="price">₹220</p>
+</div>
+
+<div class="item">
+<img src="https://images.pexels.com/photos/1600711/pexels-photo-1600711.jpeg" loading="lazy">
+<h3>Grilled Sandwich</h3>
+<p class="price">₹150</p>
+</div>
+
+<div class="item">
+<img src="https://images.pexels.com/photos/1211887/pexels-photo-1211887.jpeg" loading="lazy">
+<h3>Veg Salad</h3>
+<p class="price">₹120</p>
+</div>
+
+<div class="item">
+<img src="https://images.pexels.com/photos/410648/pexels-photo-410648.jpeg" loading="lazy">
+<h3>Paneer Tikka</h3>
+<p class="price">₹180</p>
+</div>
+
+<div class="item">
+<img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg" loading="lazy">
+<h3>Chocolate Cake</h3>
+<p class="price">₹200</p>
+</div>
+
+</div>
+<footer>
+
+<p>© 2026 <span>Foodie Restaurant</span> | Fresh Taste • Quality Food • Happy Customers</p>
+
+</footer>
+<a href="https://wa.me/918495867093" class="floating-whatsapp">💬 Order</a>
+
+<style>
+
+.floating-whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:14px 18px;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
+z-index:999;
+}
+
+.floating-whatsapp:hover{
+background:#1ebe5d;
+}
+
+</style>
+
+</body>
+  </html>
