@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About - Foodie Restaurant</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: 'Arial', sans-serif;
+  background:#111;
+  color:white;
+  line-height:1.6;
+}
+
+/* HEADER */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:15px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,0.95);
+  z-index:1000;
+  box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+.logo{
+  color:#ffb300;
+  font-size:26px;
+  font-weight:bold;
+}
+nav{
+  padding-left:30px;
+}
+nav a{
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#ffb300;
+}
+
+/* HERO */
+.hero{
+  height:50vh;
+  background:url("https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+  box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.35);
+}
+
+.hero h1{
+  color:#ffb300;
+  font-size:42px;
+  text-shadow:0 5px 15px rgba(0,0,0,0.7);
+  z-index:1;
+  padding:0 10px;
+}
+
+/* CONTENT CONTAINER */
+.container{
+  max-width:1000px;
+  margin:50px auto 80px auto;
+  padding:20px;
+}
+
+/* ABOUT SECTION */
+.about-section{
+  display:flex;
+  align-items:center;
+  gap:30px;
+  flex-wrap:wrap;
+  margin-bottom:50px;
+}
+
+.about-section img{
+  flex:1 1 300px;
+  max-height:350px;
+  border-radius:15px;
+  transition:transform 0.3s;
+}
+
+.about-section img:hover{
+  transform:scale(1.05);
+}
+
+.about-section .text{
+  flex:2 1 400px;
+  text-align:left;
+}
+
+.about-section .text h2{
+  color:#ffb300;
+  margin-bottom:15px;
+  font-size:28px;
+}
+
+.about-section .text p{
+  margin-bottom:15px;
+  font-size:16px;
+}
+
+/* FEATURES CARDS */
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.feature-card{
+  background:#1a1a1a;
+  border-radius:12px;
+  padding:25px;
+  text-align:center;
+  transition:0.3s;
+  box-shadow:0 5px 20px rgba(0,0,0,0.4);
+}
+
+.feature-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 25px rgba(255,179,0,0.3);
+}
+
+.feature-card h3{
+  color:#ffb300;
+  margin-bottom:10px;
+}
+
+.feature-card p{
+  font-size:14px;
+  color:#ddd;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:768px){
+  .about-section{
+    flex-direction:column;
+    text-align:center;
+  }
+  .about-section .text{
+    text-align:center;
+  }
+  .hero h1{
+    font-size:32px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Foodie</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>About Foodie Restaurant</h1>
+</div>
+
+<div class="container">
+
+  <div class="about-section">
+
+    <div class="text">
+      <h2>Our Story</h2>
+      <p>Foodie Restaurant was started with a passion for serving delicious food using fresh, high-quality ingredients. Our chefs combine traditional recipes with modern flavors to create an unforgettable dining experience.</p>
+      <p>We focus on quality, taste, and excellent customer service, making each visit a delightful experience. From casual meals to celebrations, we aim to delight every guest with amazing food and a cozy ambiance.</p>
+    </div>
+  </div>
+
+  <h2 style="color:#ffb300; margin-bottom:20px; text-align:center;">Our Values</h2>
+
+  <div class="features">
+    <div class="feature-card">
+      <h3>Fresh Ingredients</h3>
+      <p>We use only the highest quality, fresh ingredients for every dish we prepare.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Authentic Taste</h3>
+      <p>Traditional recipes blended with modern culinary techniques for perfect flavors.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Fast Service</h3>
+      <p>Efficient and friendly service to make your dining experience enjoyable.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Cozy Ambiance</h3>
+      <p>Comfortable and welcoming environment where guests can relax and enjoy.</p>
+    </div>
+  </div>
+
+</div>
+<a href="https://wa.me/918495867093" class="floating-whatsapp">💬 Order</a>
+
+<style>
+
+.floating-whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:14px 18px;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
+z-index:999;
+}
+
+.floating-whatsapp:hover{
+background:#1ebe5d;
+}
+
+</style>
+<footer>
+
+<p>© 2026 Foodie Restaurant | Hubli</p>
+
+<p>
+Call: 8495867093 |
+WhatsApp Orders Available
+</p>
+
+</footer>
+
+<style>
+
+footer{
+margin-top:60px;
+background:#000;
+padding:25px;
+border-top:2px solid #ffb300;
+}
+
+footer p{
+color:#aaa;
+font-size:14px;
+margin:5px;
+}
+
+</style>
+</body>
+  </html>
