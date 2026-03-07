@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact - Foodie Restaurant</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial;
+background:#111;
+color:white;
+text-align:center;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:black;
+z-index:1000;
+}
+
+.logo{
+color:#ffb300;
+font-size:22px;
+font-weight:bold;
+}
+
+nav{
+padding-left:30px;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-size:15px;
+}
+
+nav a:hover{
+color:#ffb300;
+}
+
+/* CONTAINER */
+
+.container{
+margin-top:110px;
+max-width:600px;
+margin-left:auto;
+margin-right:auto;
+background:#1a1a1a;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+h1{
+color:#ffb300;
+margin-bottom:20px;
+}
+
+/* FORM */
+
+input, textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:5px;
+font-size:14px;
+}
+
+button{
+padding:12px 25px;
+background:#ffb300;
+border:none;
+border-radius:5px;
+font-weight:bold;
+cursor:pointer;
+margin-top:10px;
+}
+
+/* CALL + WHATSAPP */
+
+.contact-buttons{
+margin-top:20px;
+}
+
+.btn{
+display:inline-block;
+padding:10px 20px;
+margin:5px;
+border-radius:5px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.call{
+background:white;
+color:black;
+border:2px solid;
+}
+
+.whatsapp{
+background:#25D366;
+color:white;
+}
+
+/* MAP */
+
+.map{
+margin-top:25px;
+border-radius:10px;
+overflow:hidden;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Foodie</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="about.html">About</a><br>
+<a href="gallery.html">Gallery</a>
+</nav>
+
+</header>
+
+<div class="container">
+
+<h1>Contact / Table Booking</h1>
+
+<form>
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<input type="date" id="date">
+
+<textarea id="message" placeholder="Message"></textarea>
+
+<button type="button" onclick="sendBooking()">Book Table</button>
+
+</form>
+
+<div class="contact-buttons">
+
+<a class="btn call" href="tel:8495867093">📞 Call</a>
+
+<a class="btn whatsapp" href="https://wa.me/918495867093">💬 WhatsApp</a>
+
+</div>
+
+<div class="map">
+
+<iframe
+src="https://www.google.com/maps?q=Hubli%20Karnataka&output=embed"
+width="100%"
+height="250"
+style="border:0;"
+loading="lazy">
+</iframe>
+
+</div>
+
+</div>
+
+<script>
+
+function sendBooking(){
+
+var name=document.getElementById("name").value;
+var phoneUser=document.getElementById("phone").value;
+var date=document.getElementById("date").value;
+var message=document.getElementById("message").value;
+
+/* SEND TO GOOGLE FORM */
+
+var formURL="https://docs.google.com/forms/d/e/YOUR_FORM_ID/formResponse";
+
+var data=new FormData();
+data.append("ENTRY_NAME",name);
+data.append("ENTRY_PHONE",phoneUser);
+data.append("ENTRY_DATE",date);
+data.append("ENTRY_MESSAGE",message);
+
+fetch(formURL,{
+method:"POST",
+mode:"no-cors",
+body:data
+});
+
+/* OPEN WHATSAPP */
+
+var phone="918495867093";
+
+var text="Table Booking:%0A"
++"Name: "+name+"%0A"
++"Phone: "+phoneUser+"%0A"
++"Date: "+date+"%0A"
++"Message: "+message;
+
+var url="https://wa.me/"+phone+"?text="+text;
+
+window.open(url,"_blank");
+
+}
+
+</script>
+<footer>
+
+<p>© 2026 Foodie Restaurant | Hubli</p>
+
+<p>
+Call: 8495867093 |
+WhatsApp Orders Available
+</p>
+
+</footer>
+
+<style>
+
+footer{
+margin-top:60px;
+background:#000;
+padding:25px;
+border-top:2px solid #ffb300;
+}
+
+footer p{
+color:#aaa;
+font-size:14px;
+margin:5px;
+}
+
+</style>
+</body>
+</html>
