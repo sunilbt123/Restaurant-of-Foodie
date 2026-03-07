@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Gallery - Foodie Restaurant</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:#111;
+  color:white;
+  line-height:1.6;
+}
+
+/* HEADER */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:15px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,0.9);
+  z-index:1000;
+  box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+.logo{
+  color:#ffb300;
+  font-size:24px;
+  font-weight:bold;
+}
+
+nav{
+  padding-left:30px;
+}
+
+nav a{
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#ffb300;
+}
+
+/* HERO */
+.hero{
+  height:40vh;
+  background:url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+}
+
+.hero::after{
+  content:"";
+  position:absolute;
+  top:0; left:0; width:100%; height:100%;
+  background:rgba(0,0,0,0.5);
+}
+
+.hero h1{
+  color:#ffb300;
+  font-size:36px;
+  z-index:1;
+}
+
+/* NEW SECTION TITLE */
+.gallery-title{
+  text-align:center;
+  margin-top:40px;
+}
+
+.gallery-title h2{
+  color:#ffb300;
+  font-size:28px;
+}
+
+.gallery-title p{
+  color:#ccc;
+  margin-top:8px;
+}
+
+/* GALLERY GRID */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+  max-width:1100px;
+  margin:50px auto 80px auto;
+  padding:0 20px;
+}
+
+.gallery img{
+  width:100%;
+  height:240px;   /* bigger frame */
+  object-fit:cover;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.5);
+  transition:0.3s;
+}
+
+.gallery img:hover{
+  transform:scale(1.05);
+  box-shadow:0 12px 30px rgba(0,0,0,0.7);
+}
+
+/* FOOTER */
+footer{
+  background:#000;
+  text-align:center;
+  padding:30px 20px;
+  border-top:1px solid #222;
+}
+
+footer h3{
+  color:#ffb300;
+  margin-bottom:10px;
+}
+
+footer p{
+  color:#aaa;
+  font-size:14px;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:768px){
+  .hero h1{
+    font-size:28px;
+  }
+  .gallery img{
+    height:220px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Foodie</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>Our Gallery</h1>
+</div>
+
+<!-- Added title section -->
+<div class="gallery-title">
+<h2>Delicious Moments</h2>
+<p>Explore some of our best dishes and restaurant atmosphere</p>
+</div>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=60" loading="lazy">
+<img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=60" loading="lazy">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=800&q=60" loading="lazy">
+<img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=60" loading="lazy">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60" loading="lazy">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=60" loading="lazy">
+<img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=60" loading="lazy">
+
+</div>
+
+<footer>
+<h3>Foodie Restaurant</h3>
+<p>Serving delicious food with love and fresh ingredients.</p>
+<p>© 2026 Foodie Restaurant. All Rights Reserved.</p>
+</footer>
+<a href="https://wa.me/918495867093" class="floating-whatsapp">💬 Order</a>
+
+<style>
+
+.floating-whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:14px 18px;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.4);
+z-index:999;
+}
+
+.floating-whatsapp:hover{
+background:#1ebe5d;
+}
+
+</style>
+</body>
+</html>
